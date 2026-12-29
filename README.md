@@ -1,5 +1,9 @@
 # Pick Your Panel
 
+![Comic in four steps. 1: a person asks, Should I build this app? 2: they approve five suggested roles. 3: an app market analyst, a customer, an iOS developer, a privacy and consumer law specialist and a sceptical bootstrapped investor answer in separate booths. 4: a blindfolded judge compares answers A to E and gives a verdict.](images/how-it-works.png)
+
+*Illustrated example, not a recorded result. In the real skill you approve or change the roles by replying in the chat.*
+
 A Claude skill that chooses five advisors for your question, lets you change them, and has a blind judge weigh their answers.
 
 A pricing decision and a conflict in your team need different people in the room. So this skill has no fixed cast: the roles depend on what you ask.
